@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  roundcube:
+    image: 'roundcube/roundcubemail:latest'
+    restart: always
+    environment:
+      ROUNDCUBEMAIL_DEFAULT_HOST: 'tls://imap.hostinger.com'
+      ROUNDCUBEMAIL_DEFAULT_PORT: 993
+      ROUNDCUBEMAIL_SMTP_SERVER: 'tls://smtp.hostinger.com'
+      ROUNDCUBEMAIL_SMTP_PORT: 465
+      ROUNDCUBEMAIL_DEFAULT_DOMAIN: 'https://mail.ulc-games.com'
+      ROUNDCUBEMAIL_USERNAME_DOMAIN: 'https://mail.ulc-games.com'
